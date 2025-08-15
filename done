@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scrolling Latest Leads</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  display: flex;
+  gap: 20px;
+}
+.column {
+  flex: 1 1 48%;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.column-header {
+  background: #e60023;
+  color: #fff;
+  padding: 8px 12px;
+  font-weight: bold;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.column-header a {
+  color: #fff;
+  font-size: 12px;
+  text-decoration: none;
+}
+.scroll-container {
+  height: 250px; /* visible height */
+  overflow: hidden;
+  position: relative;
+}
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  animation: scroll-up 10s linear infinite;
+}
+.list li {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid #eee;
+  background: #fff;
+}
+.flag {
+  width: 20px;
+  height: auto;
+  margin-right: 10px;
+}
+.item-text {
+  flex: 1;
+  font-size: 13px;
+  color: #333;
+}
+.item-date {
+  font-size: 12px;
+  color: #777;
+  white-space: nowrap;
+}
+.buy-leads-box {
+  background: #fff;
+  border-radius: 6px;
+  padding: 10px;
+  width: 100%;
+}
+
+.title {
+  background: red;
+  color: white;
+  padding: 6px 10px;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.columns {
+  display: flex;
+  gap: 10px;
+}
+
+.scroll-container {
+  height: 300px; /* Adjust height */
+  overflow: hidden;
+  flex: 1;
+}
+
+.scroll-content {
+  display: flex;
+  flex-direction: column;
+  animation: scroll-vertical 6s linear infinite;
+}
+
+.item {
+	padding: 10px 8px;
+	border-bottom: 2px solid #eee;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	white-space: nowrap;
+	background: #ccc;
+	margin-top: 10px;
+	font-weight: bold;
+}
+
+.item img {
+  width: 80px;
+  height: 50px;
+  flex-shrink: 0; /* Prevent shrinking */
+  vertical-align: middle; /* Ensure inline vertical alignment */
+  border:1px solid #ccc;
+}
+
+@keyframes scroll-vertical {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-50%); }
+}
+
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Latest Buy Leads -->
+  <div class="column">
+   <div class="buy-leads-box">
+  <h3 class="title">LATEST BUY LEADS</h3>
+  <div class="columns">
+    
+    <!-- Column 1 -->
+    <div class="scroll-container">
+      <div class="scroll-content">
+        <div class="item">
+          <img src="https://flagcdn.com/w160/us.png" alt="USA"> <span>BLCO <br> Depend upon the price</span>
+        </div>
+        <div class="item">
+          <img src="https://flagcdn.com/w160/sg.png" alt="Singapore"><span> Crude Oil <br> 100000 Ton/Tons</span>
+        </div>
+        <div class="item">
+          <img src="https://flagcdn.com/w160/in.png" alt="India"><span> Crude Oil <br> 100000 Metric Ton</span>
+        </div>
+
+        <!-- Duplicate for seamless scroll -->
+        <div class="item">
+          <img src="https://flagcdn.com/w160/us.png" alt="USA"> <span>BLCO <br> Depend upon the price</span>
+        </div>
+        <div class="item">
+          <img src="https://flagcdn.com/w160/sg.png" alt="Singapore"> <span>Crude Oil <br> 100000 Ton/Tons</span>
+        </div>
+        <div class="item">
+          <img src="https://flagcdn.com/w160/in.png" alt="India"><span> Crude Oil <br> 100000 Metric Ton</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="scroll-container">
+      <div class="scroll-content">
+        <div class="item">
+          <img src="https://flagcdn.com/w160/cn.png" alt="China"> <span>Copper Ore <br> 5000 MT</span>
+        </div>
+        <div class="item">
+          <img src="https://flagcdn.com/w160/ae.png" alt="UAE"> <span>Steel Rods <br> 2000 MT</span>
+        </div>
+        <div class="item">
+          <img src="https://flagcdn.com/w160/pk.png" alt="Pakistan"><span> Rice <br> 1000 Bags</span>
+        </div>
+
+        <!-- Duplicate for seamless scroll -->
+        <div class="item">
+          <img src="https://flagcdn.com/w160/cn.png" alt="China"><span> Copper Ore <br> 5000 MT</span>
+        </div>
+        <div class="item">
+          <img src="https://flagcdn.com/w160/ae.png" alt="UAE"><span> Steel Rods <br> 2000 MT</span>
+        </div>
+        <div class="item">
+          <img src="https://flagcdn.com/w160/pk.png" alt="Pakistan"><span> Rice <br> 1000 Bags</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+   
+
+
+  </div>
+
+  <!-- Latest Seller Leads -->
+  <div class="column">
+    <div class="column-header" style="background:#ff0000;">
+      <span>LATEST SELLER LEADS</span>
+      <a href="#">View all products</a>
+    </div>
+    <div class="scroll-container">
+  <div class="scroll-content">
+    <!-- Original content -->
+    <div class="item">🇺🇸 BLCO | Depend upon the price</div>
+    <div class="item">🇸🇬 Crude Oil | 100000 Ton/Tons</div>
+    <div class="item">🇮🇳 Crude Oil | 100000 Metric Ton</div>
+
+    <!-- Duplicate content for seamless loop -->
+    <div class="item">🇺🇸 BLCO | Depend upon the price</div>
+    <div class="item">🇸🇬 Crude Oil | 100000 Ton/Tons</div>
+    <div class="item">🇮🇳 Crude Oil | 100000 Metric Ton</div>
+  </div>
+</div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
